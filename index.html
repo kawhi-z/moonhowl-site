@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-base-path="/" data-asset-prefix="./">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#160708" />
+  <title>Free Werewolf Role Generator: Play Without Cards | Moonhowl</title>
+  <meta name="description" content="Play werewolf without cards with this free werewolf role generator. Show one QR code per seat for 4 to 20 players. No login, nothing to install." />
+  <link rel="canonical" href="https://moonhowl.krisfun.com/" />
+  <link rel="alternate" hreflang="en" href="https://moonhowl.krisfun.com/" />
+  <link rel="alternate" hreflang="de" href="https://moonhowl.krisfun.com/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://moonhowl.krisfun.com/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://moonhowl.krisfun.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Moonhowl" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Free Werewolf Role Generator: Play Without Cards" />
+  <meta property="og:description" content="Deal werewolf roles at the table with one QR code per seat. Works for 4 to 20 players with no sign-up and nothing to install." />
+  <meta property="og:url" content="https://moonhowl.krisfun.com/" />
+  <meta property="og:image" content="https://moonhowl.krisfun.com/img/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Moonhowl woodcut Werewolf role cards fanned out for 4 to 20 players with one QR code per seat" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free Werewolf Role Generator: Play Without Cards" />
+  <meta name="twitter:description" content="Deal werewolf roles at the table with one QR code per seat. Works for 4 to 20 players with no sign-up and nothing to install." />
+  <meta name="twitter:image" content="https://moonhowl.krisfun.com/img/og-cover.jpg" />
+  <meta name="twitter:image:alt" content="Moonhowl woodcut Werewolf role cards fanned out for 4 to 20 players with one QR code per seat" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23160708'/%3E%3Cpath d='M21.5 6.5a10 10 0 1 0 4.2 18.4A8.4 8.4 0 0 1 21.5 6.5Z' fill='%23F0D9A0'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./style.css" />
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you play werewolf without cards?","acceptedAnswer":{"@type":"Answer","text":"Pick your player count above, tap Deal, and show each seat's QR code one at a time. Everyone scans their own code to check their secret role on their phone, then puts the phone away so the table can play with eyes closed at night and open discussion by day."}},{"@type":"Question","name":"How many players do you need for werewolf?","acceptedAnswer":{"@type":"Answer","text":"You can start with 4 players for a quick warm-up or rules teach, and this dealer scales up to 20 seats. Most groups find 6 to 12 players hits the sweet spot: enough special roles for real deduction without day discussions dragging on too long."}},{"@type":"Question","name":"How many werewolves should be in a game?","acceptedAnswer":{"@type":"Answer","text":"A practical rule of thumb is roughly one werewolf for every three to four players. This generator defaults to 1 wolf for 4 to 5 players, 2 for 6 to 8, 3 for 9 to 11, 4 for 12 to 15, 5 for 16 to 18, and 6 for 19 to 20, as shown in the table above. You can always tweak counts before dealing."}},{"@type":"Question","name":"What if someone at the table does not have a phone?","acceptedAnswer":{"@type":"Answer","text":"No problem. On that player's seat card, tap Show here instead of scanning. Hand your phone over, let them press and hold to peek at their role, and have them release the screen to cover it before passing the phone back."}},{"@type":"Question","name":"Can other players see my card or cheat?","acceptedAnswer":{"@type":"Answer","text":"Each QR code only holds that one seat's card, the role name is obfuscated in the link, and holding to peek helps keep casual glances off your screen. The host view also hides seat assignments after dealing so the dealer can join the round. That said, this is a simple table helper, not an anti-cheat system: it relies on friends not scanning someone else's code or peeking over shoulders."}},{"@type":"Question","name":"Do we need an internet connection to use this?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each player's phone needs an internet connection when scanning the QR code so their browser can load the card page. There is no live room to stay connected to, so once everyone has seen their role, you can put phones away and do not need to stay online."}},{"@type":"Question","name":"Do we still need someone to be the moderator?","acceptedAnswer":{"@type":"Answer","text":"If you use this webpage, yes. After dealing, the page includes a built-in text night guide with read-aloud cues and a day timer, so one person still needs to act as moderator and read it aloud. If everyone wants to play at the table instead of moderating, the Moonhowl iPhone app can narrate the night with voice. Keep in mind that cards dealt on this webpage do not carry over into the app, so you will deal a fresh round inside Moonhowl."}}]}
+  </script>
+</head>
+<body>
+  <div class="site-shell" id="siteShell" data-mode="host">
+    <header class="site-bar">
+      <div class="site-bar-inner">
+        <a class="brand-link" href="/" id="brandLink">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+              <path d="M16.8 3.6a8.6 8.6 0 1 0 3.6 15.8A7.2 7.2 0 0 1 16.8 3.6Z" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-title">Moonhowl</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="page-main" id="pageMain">
+      <!-- ==================== TABLETOP STAGE ==================== -->
+      <section class="tool-stage" id="toolStage" aria-label="Moonhowl">
+        <div class="tabletop" id="toolCard">
+          <noscript>
+            <div class="noscript-notice" role="status">
+              <p>JavaScript is required to shuffle and deal cards in your browser. Please turn on JavaScript and reload this page.</p>
+            </div>
+          </noscript>
+
+          <!-- HOST VIEW 1: SETUP (WOODCUT DECK FAN) -->
+          <div class="view view-setup" id="hostSetupView">
+            <div class="setup-stage">
+              <div class="setup-top-band">
+                <div class="setup-folio-head">
+                  <h1 class="serif-title setup-title" id="mainHeading" tabindex="-1">Free Werewolf Role Generator for Your Table</h1>
+                </div>
+
+                <div class="count-band">
+                  <button type="button" class="step-btn step-btn-lg" id="playersMinus" aria-label="Decrease players">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                  </button>
+                  <div class="count-center">
+                    <output class="count-value serif-num" id="playerCountValue" for="playersMinus playersPlus">8</output>
+                    <span class="count-caption">Players</span>
+                  </div>
+                  <button type="button" class="step-btn step-btn-lg" id="playersPlus" aria-label="Increase players">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="fan-stage" id="fanStage">
+                <div class="deck-fan" id="deckFan" role="group" aria-label="Current deck fanned out. Tap any card to adjust its count."></div>
+                <p class="fan-empty-note muted-copy" id="fanEmptyNote" hidden>No cards in deck yet. Open All roles or restore recommended.</p>
+              </div>
+
+              <!-- Compact inline adjuster when a fanned card is tapped -->
+              <div class="card-inspector" id="cardInspector" hidden>
+                <div class="inspector-main">
+                  <div class="inspector-copy">
+                    <div class="inspector-title-line">
+                      <span class="inspector-name serif-title" id="inspectorRoleName"></span>
+                      <span class="inspector-team" id="inspectorRoleTeam"></span>
+                    </div>
+                    <p class="inspector-tip muted-copy" id="inspectorRoleTip"></p>
+                  </div>
+                  <div class="inspector-controls">
+                    <div class="stepper inspector-stepper">
+                      <button type="button" class="step-btn" id="inspectorMinus" aria-label="Remove ">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                      </button>
+                      <span class="role-qty serif-num" id="inspectorQty">0</span>
+                      <button type="button" class="step-btn" id="inspectorPlus" aria-label="Add ">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                      </button>
+                    </div>
+                    <button type="button" class="text-btn inspector-done-btn" id="inspectorCloseBtn">Done</button>
+                  </div>
+                </div>
+                <p class="inspector-limit-note" id="inspectorLimitNote" role="status" hidden></p>
+              </div>
+
+              <div class="fan-meta-bar">
+                <div class="fan-meta-left">
+                  <span class="roster-tally" id="rosterTally">8 of 8 cards</span>
+                  <span class="fan-hint-sep" aria-hidden="true">·</span>
+                  <span class="fan-tap-hint" id="fanTapHint">Tap a card to adjust</span>
+                </div>
+                <div class="fan-meta-actions">
+                  <button type="button" class="text-btn" id="resetBoardBtn" hidden>Use recommended</button>
+                  <button type="button" class="text-btn drawer-toggle-btn" id="toggleRoleDrawerBtn" aria-expanded="false" aria-controls="roleDrawer">All roles</button>
+                </div>
+              </div>
+
+              <div class="setup-cta-wrap">
+                <p class="validation-msg" id="setupError" role="alert" hidden></p>
+                <button type="button" class="btn-primary btn-deal" id="dealBtn">Deal 8 cards</button>
+              </div>
+            </div>
+
+            <!-- Collapsed by default on both mobile & desktop; deck fan leads -->
+            <aside class="setup-ledger" id="roleDrawer" data-open="false" aria-label="Deck composition">
+              <div class="ledger-head">
+                <span class="section-label">Deck composition</span>
+                <span class="ledger-hint muted-copy">4 to 20 seats</span>
+              </div>
+              <ul class="role-list" id="roleList" aria-label="Deck composition"></ul>
+            </aside>
+          </div>
+
+          <!-- HOST VIEW 2A: SHUFFLING TRANSITION (~600ms, SKIPPABLE) -->
+          <div class="view view-shuffle" id="hostShuffleView" hidden>
+            <div class="shuffle-stage" id="shuffleStage">
+              <div class="shuffle-deck" id="shuffleDeck" aria-hidden="true">
+                <div class="shuffle-card shuffle-card-1"><img src="./img/card_back.jpg" alt="" draggable="false" loading="lazy" width="168" height="230" /></div>
+                <div class="shuffle-card shuffle-card-2"><img src="./img/card_back.jpg" alt="" draggable="false" loading="lazy" width="168" height="230" /></div>
+                <div class="shuffle-card shuffle-card-3"><img src="./img/card_back.jpg" alt="" draggable="false" loading="lazy" width="168" height="230" /></div>
+                <div class="shuffle-card shuffle-card-4"><img src="./img/card_back.jpg" alt="" draggable="false" loading="lazy" width="168" height="230" /></div>
+                <div class="shuffle-card shuffle-card-5"><img src="./img/card_back.jpg" alt="" draggable="false" loading="lazy" width="168" height="230" /></div>
+              </div>
+              <div class="shuffle-caption">
+                <h2 class="serif-title" id="shuffleHeading" tabindex="-1">Shuffling the deck</h2>
+                <p class="muted-copy" id="shuffleSubcopy"></p>
+              </div>
+              <button type="button" class="text-btn shuffle-skip-btn" id="skipShuffleBtn">Skip</button>
+            </div>
+          </div>
+
+          <!-- HOST VIEW 2B: DEALING STACK -->
+          <div class="view view-deal" id="hostDealView" hidden>
+            <div class="deal-layout">
+              <div class="deal-topbar">
+                <button type="button" class="text-btn new-deal-top-btn" id="dealNewDealBtn">New deal</button>
+                <h2 class="serif-num deal-seat-heading" id="dealSeatTitle" tabindex="-1"></h2>
+                <span class="deal-topbar-spacer" aria-hidden="true"></span>
+              </div>
+
+              <div class="table-ring-panel">
+                <div class="table-ring" id="seatPips" role="progressbar" aria-label="Table seating dealing progress" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1"></div>
+              </div>
+
+              <div class="deck-stage" id="deckStage">
+                <div class="deck-stack" id="deckStack">
+                  <div class="stack-ghost stack-ghost-2" aria-hidden="true"></div>
+                  <div class="stack-ghost stack-ghost-1" aria-hidden="true"></div>
+
+                  <article class="deal-card" id="activeDealCard" tabindex="0">
+                    <img class="card-art-bg" src="./img/card_back.jpg" alt="" draggable="false" loading="lazy" width="312" height="416" />
+                    <div class="deal-card-overlay">
+                      <div class="deal-card-top">
+                        <span class="seat-plate serif-num" id="cardSeatPlate"></span>
+                        <span class="seat-state-mark" id="cardSeenMark" hidden>
+                          <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5 8 14l7.5-8"/></svg>
+                          <span>Shown here</span>
+                        </span>
+                      </div>
+
+                      <div class="qr-medallion">
+                        <div class="qr-box" id="seatQrBox"></div>
+                        <span class="qr-caption" id="qrCaption"></span>
+                      </div>
+
+                      <div class="deal-card-foot">
+                        <span class="swipe-cue" id="swipeCue"></span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <div class="deal-actions">
+                <div class="deal-nav-row">
+                  <button type="button" class="btn-ghost" id="prevSeatBtn" disabled>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+                    <span>Back</span>
+                  </button>
+                  <button type="button" class="btn-primary" id="nextSeatBtn">
+                    <span id="nextSeatLabel">Next seat</span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                  </button>
+                </div>
+                <button type="button" class="btn-outline btn-show-here" id="showHereBtn">Show here</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- HOST VIEW 2C: SHOW HERE (PASS DEVICE) -->
+          <div class="view view-pass no-select-surface" id="hostPassView" hidden>
+            <div class="player-column">
+              <div class="pass-topbar">
+                <span class="pass-badge" id="passSeatLabel"></span>
+                <button type="button" class="text-btn" id="cancelPassBtn">Back to QR</button>
+              </div>
+
+              <div class="pass-instruction">
+                <h2 class="serif-title" id="passHeading" tabindex="-1"></h2>
+                <p class="muted-copy">Hold the card to lift the corner. Release before passing back.</p>
+              </div>
+
+              <div class="peek-stage">
+                <div class="flip-card" id="hostPeekCard" role="button" tabindex="0" aria-pressed="false">
+                  <div class="flip-inner">
+                    <div class="flip-face flip-front" id="hostPeekFront" aria-hidden="true">
+                      <img id="hostPeekArt" alt="" draggable="false" width="312" height="416" />
+                    </div>
+                    <div class="flip-face flip-back">
+                      <img src="./img/card_back.jpg" alt="Face-down woodcut role card" draggable="false" loading="lazy" width="312" height="416" />
+                      <span class="peel-corner-mark" aria-hidden="true"></span>
+                      <div class="face-down-cue">
+                        <span>Hold to peek</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="role-readout" id="hostPeekReadout" aria-live="polite" aria-atomic="true">
+                <div class="readout-hidden" id="hostReadoutHidden">
+                  <p class="readout-prompt">Card is face down</p>
+                  <p class="muted-copy">Hold the card or button below. Space or Enter also works.</p>
+                </div>
+                <div class="readout-shown" id="hostReadoutShown" hidden>
+                  <div class="readout-title-row">
+                    <h3 class="serif-title" id="hostRoleName"></h3>
+                    <span class="faction-tag" id="hostRoleFaction"></span>
+                  </div>
+                  <p class="readout-tip" id="hostRoleTip"></p>
+                </div>
+              </div>
+
+              <div class="pass-footer">
+                <button type="button" class="btn-hold" id="hostHoldBtn" aria-pressed="false">Hold to peek</button>
+                <button type="button" class="btn-primary" id="hostDonePassBtn">Covered · Next seat</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- HOST VIEW 3: ALL DEALT (TWO FOCAL PATHS: NIGHT GUIDE + HEAR NARRATOR) -->
+          <div class="view view-complete" id="hostCompleteView" hidden>
+            <div class="complete-layout">
+              <div class="complete-hero">
+                <span class="complete-moon-mark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                    <path d="M16.8 3.6a8.6 8.6 0 1 0 3.6 15.8A7.2 7.2 0 0 1 16.8 3.6Z" fill="currentColor"/>
+                  </svg>
+                </span>
+                <div class="complete-hero-text">
+                  <h2 class="serif-title complete-title" id="completeHeading" tabindex="-1">Close your eyes.</h2>
+                  <p class="complete-subtitle muted-copy" id="completeSubtitle"></p>
+                </div>
+                <p class="complete-roster-quiet" id="completeRosterSummary"></p>
+                <p class="complete-privacy-quiet">Seat assignments stay hidden on this device so you can play too.</p>
+              </div>
+
+              <div class="complete-panels">
+                <section class="complete-panel complete-panel-guide" aria-labelledby="completeGuideTitle">
+                  <div class="panel-head">
+                    <h3 class="serif-title" id="completeGuideTitle">Night guide</h3>
+                    <p class="muted-copy">Read-aloud cues and day timer for a human moderator, tailored to this deck.</p>
+                  </div>
+                  <p class="guide-wake-preview" id="completeGuidePreview"></p>
+                  <div class="panel-action">
+                    <button type="button" class="btn-primary btn-guide-open" id="openGuideBtn">Start night guide</button>
+                  </div>
+                </section>
+
+                <section class="complete-panel complete-panel-narrator" id="narratorSection" aria-labelledby="completeNarratorTitle">
+                  <div class="panel-head">
+                    <h3 class="serif-title" id="completeNarratorTitle">Hear the narrator</h3>
+                    <p class="muted-copy">Preview the iPhone app voice so everyone at the table can play.</p>
+                  </div>
+
+                  <div class="voice-switch" role="group" aria-label="Hear the narrator">
+                    <button type="button" class="voice-tab" id="voiceKeeperBtn" data-voice="keeper" aria-pressed="false">The Night Watchman</button>
+                    <button type="button" class="voice-tab" id="voiceCroneBtn" data-voice="crone" aria-pressed="false">The Old Crone</button>
+                  </div>
+
+                  <div class="narrator-player">
+                    <button type="button" class="btn-outline narrator-play-btn" id="narratorPlayBtn" aria-pressed="false">
+                      <span class="narrator-icon" id="narratorPlayIcon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5.5v13l10.5-6.5L8 5.5Z"/></svg>
+                      </span>
+                      <span id="narratorPlayLabel">Play 10s sample</span>
+                    </button>
+                    <div class="narrator-meter">
+                      <div class="narrator-track" aria-hidden="true">
+                        <div class="narrator-fill" id="narratorProgressFill"></div>
+                      </div>
+                      <span class="narrator-time serif-num" id="narratorTime">0:00 / 0:10</span>
+                    </div>
+                  </div>
+                  <p class="narrator-status muted-copy" id="narratorStatus" role="status" hidden></p>
+
+                  <div class="complete-app-cta">
+                    <a class="text-btn btn-store-quiet" id="storeLinkBtn" data-store-cta="complete" href="https://apps.apple.com/app/id6849438827" target="_blank" rel="noopener noreferrer" hidden>
+                      <span>Get Moonhowl on the App Store</span>
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                    </a>
+                    <p class="iphone-only-note" id="completeNonIphoneNote" data-non-iphone-note="complete">Moonhowl voice narrator is an iPhone app on the App Store.</p>
+                  </div>
+                </section>
+              </div>
+
+              <div class="complete-footer">
+                <button type="button" class="quiet-link-btn" id="reviewSeatsBtn">Review seat QRs</button>
+                <span class="complete-footer-sep" id="reviewSeatsSep" aria-hidden="true">·</span>
+                <button type="button" class="quiet-link-btn" id="clearSeatsBtn">Clear local seat codes</button>
+                <span class="seats-cleared-note" id="seatsClearedNote" hidden>Seat codes cleared on this device</span>
+                <span class="complete-footer-sep" aria-hidden="true">·</span>
+                <button type="button" class="quiet-link-btn" id="dealAgainBtn">New deal</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- HOST VIEW 4: HUMAN MODERATOR NIGHT GUIDE -->
+          <div class="view view-guide" id="hostGuideView" hidden>
+            <div class="guide-topbar">
+              <span class="guide-night-label serif-title" id="guideNightBadge"></span>
+              <span class="guide-step-counter serif-num" id="guideStepCounter"></span>
+              <button type="button" class="text-btn" id="guideCloseBtn">Done</button>
+            </div>
+
+            <div class="seat-pips guide-pips" id="guidePips" role="progressbar" aria-label="Night 1" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1"></div>
+
+            <div class="guide-body">
+              <div class="guide-script-col">
+                <div class="guide-step-head">
+                  <span class="guide-step-emblem" id="guideStepEmblem" aria-hidden="true"></span>
+                  <div class="guide-step-titles">
+                    <h2 class="serif-title guide-heading" id="guideHeading" tabindex="-1"></h2>
+                    <span class="guide-role-tag" id="guideRoleTag"></span>
+                  </div>
+                </div>
+
+                <div class="guide-read-block">
+                  <span class="guide-micro-label">Read aloud</span>
+                  <blockquote class="guide-quote serif-title" id="guideReadAloud"></blockquote>
+                </div>
+
+                <div class="guide-cue-block">
+                  <span class="guide-micro-label">Moderator cue</span>
+                  <p class="guide-cue-text" id="guideModCue"></p>
+                </div>
+
+                <p class="guide-privacy-note muted-copy" id="guidePrivacyNote">Roles only — seat assignments are never shown here.</p>
+              </div>
+
+              <div class="guide-dawn-col" id="guideDawnExtras" hidden>
+                <div class="guide-notes-block">
+                  <h3 class="section-label">Check before announcing morning</h3>
+                  <ul class="guide-notes-list" id="guideDawnNotes"></ul>
+                </div>
+
+                <div class="guide-timer" id="guideTimer">
+                  <div class="timer-head">
+                    <span class="section-label">Discussion timer</span>
+                    <output class="timer-display serif-num" id="timerDisplay">05:00</output>
+                  </div>
+                  <div class="timer-presets" role="group" aria-label="Discussion timer">
+                    <button type="button" class="timer-preset-btn" data-timer-min="3">3 min</button>
+                    <button type="button" class="timer-preset-btn is-selected" data-timer-min="5">5 min</button>
+                    <button type="button" class="timer-preset-btn" data-timer-min="8">8 min</button>
+                  </div>
+                  <div class="timer-controls">
+                    <button type="button" class="btn-outline" id="timerToggleBtn">Start</button>
+                    <button type="button" class="btn-ghost" id="timerPlusBtn">+1m</button>
+                    <button type="button" class="btn-ghost" id="timerResetBtn">Reset</button>
+                  </div>
+                  <p class="timer-done-msg" id="timerDoneMsg" role="status" hidden>Time is up — call the village to vote.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="guide-footer">
+              <button type="button" class="btn-ghost" id="guidePrevBtn" disabled>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+                <span>Back</span>
+              </button>
+              <button type="button" class="btn-primary" id="guideNextBtn">
+                <span id="guideNextLabel">Next cue</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- PLAYER VIEW: FULL WOODCUT CARD BACK + CORNER LIFT + TUCK -->
+          <div class="view view-player no-select-surface" id="playerActiveView" hidden>
+            <div class="player-column">
+              <div class="player-header">
+                <h2 class="serif-title" id="playerSeatHeading" tabindex="-1"></h2>
+                <p class="muted-copy" id="playerSubcopy">Hold card to lift corner · Release to cover</p>
+              </div>
+
+              <div class="player-live-wrap" id="playerLiveWrap">
+                <div class="peek-stage">
+                  <div class="flip-card" id="playerPeekCard" role="button" tabindex="0" aria-pressed="false" aria-label="Hold to reveal your role">
+                    <div class="flip-inner">
+                      <div class="flip-face flip-front" id="playerPeekFront" aria-hidden="true">
+                        <img id="playerPeekArt" alt="" draggable="false" width="312" height="416" />
+                      </div>
+                      <div class="flip-face flip-back">
+                        <img src="./img/card_back.jpg" alt="Face-down woodcut role card" draggable="false" loading="lazy" width="312" height="416" />
+                        <span class="peel-corner-mark" aria-hidden="true"></span>
+                        <div class="face-down-cue">
+                          <span>Hold to lift</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="role-readout" id="playerPeekReadout" aria-live="polite" aria-atomic="true">
+                  <div class="readout-hidden" id="playerReadoutHidden">
+                    <p class="readout-prompt">Face down</p>
+                    <p class="muted-copy">Hold the card or button to peek. Release, slide away, or switch apps to cover instantly.</p>
+                  </div>
+                  <div class="readout-shown" id="playerReadoutShown" hidden>
+                    <div class="readout-title-row">
+                      <h3 class="serif-title" id="playerRoleName"></h3>
+                      <span class="faction-tag" id="playerRoleFaction"></span>
+                    </div>
+                    <p class="readout-tip" id="playerRoleTip"></p>
+                  </div>
+                </div>
+
+                <div class="player-footer">
+                  <button type="button" class="btn-hold" id="playerHoldBtn" aria-pressed="false">Hold to peek</button>
+                  <button type="button" class="btn-outline btn-ack-role" id="playerAckBtn" hidden>I know my role</button>
+                  <p class="player-host-prompt" id="playerHostPrompt" hidden>
+                    <button type="button" class="quiet-link-btn" id="playerHostOwnBtn">Deal your own table</button>
+                  </p>
+                </div>
+              </div>
+
+              <div class="player-tucked" id="playerTuckedView" hidden>
+                <div class="tucked-card-thumb" aria-hidden="true">
+                  <img src="./img/card_back.jpg" alt="" draggable="false" loading="lazy" width="150" height="200" />
+                  <span class="tucked-corner-mark"></span>
+                </div>
+                <h3 class="serif-title" id="playerTuckedTitle" tabindex="-1"></h3>
+                <p class="muted-copy tucked-body">Set your phone down and wait for nightfall. You can peek again anytime if you forget.</p>
+                <div class="tucked-actions">
+                  <button type="button" class="btn-outline" id="playerPeekAgainBtn">Peek again</button>
+                  <button type="button" class="quiet-link-btn" id="playerTuckedHostBtn">Deal your own table</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PLAYER VIEW: INVALID OR UNSUPPORTED LINK -->
+          <div class="view view-error" id="playerErrorView" hidden>
+            <div class="error-card-inner">
+              <div class="error-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+              </div>
+              <h2 class="serif-title" id="playerErrorTitle" tabindex="-1">This card link is incomplete or damaged</h2>
+              <p class="muted-copy" id="playerErrorBody">Ask the host to show your seat QR code again, or start a new table on your own device.</p>
+              <button type="button" class="btn-primary error-action-btn" id="errorHostBtn">Deal your own table</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== EDITORIAL GUIDE (BELOW TABLETOP, HIDDEN IN PLAYER MODE) ==================== -->
+      <article class="seo-content" id="seoContent">
+        <div class="seo-intro">
+          <p class="seo-lead">Want to play werewolf without cards? Pick your group size, show one QR code per seat, and let everyone scan their secret role on their own phone with no account and nothing to install.</p>
+        </div>
+      <section class="seo-section seo-howto" aria-labelledby="seo-howto-title">
+        <div class="seo-section-head">
+          <h2 class="serif-title seo-heading" id="seo-howto-title">How it works</h2>
+        </div>
+        <div class="seo-section-body">
+          <ol class="howto-list">
+            <li class="howto-item">
+              <h3 class="serif-title">Pick your group size</h3>
+              <p>Choose anywhere from 4 to 20 players. A balanced role list fills in automatically, and you can adjust counts for Werewolves, Villagers, Seer, Witch, Hunter, Bodyguard, or Cupid before dealing.</p>
+            </li>
+            <li class="howto-item">
+              <h3 class="serif-title">Deal one QR code per seat</h3>
+              <p>Tap Deal to shuffle the deck locally in your browser. Show Seat 1&#39;s QR code to the first player, then swipe or tap to move on to the next seat.</p>
+            </li>
+            <li class="howto-item">
+              <h3 class="serif-title">Scan and peek in private</h3>
+              <p>Each player scans their seat&#39;s QR code with their own camera and holds the card on screen to peek. Letting go flips it face down right away. If someone has no phone, tap Show here so they can peek on yours instead.</p>
+            </li>
+            <li class="howto-item">
+              <h3 class="serif-title">Start the night</h3>
+              <p>Once all seats are dealt, the host screen hides who got what so the dealer can play too. Run the night with a human moderator, or open Moonhowl on an iPhone for hands-free voice narration.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="seo-section seo-table-section" aria-labelledby="seo-table-caption">
+        <div class="seo-section-head">
+          <h2 id="seo-table-caption" class="serif-title seo-heading">Recommended werewolf role setup for 4 to 20 players</h2>
+        </div>
+        <div class="seo-section-body">
+          <div class="table-wrap">
+            <table class="setup-table">
+              <thead>
+                <tr>
+<th scope="col" class="col-num">Players</th><th scope="col" class="col-num">Werewolves</th><th scope="col" class="col-roles">Special roles</th><th scope="col" class="col-num">Villagers</th>
+                </tr>
+              </thead>
+              <tbody>
+            <tr><th scope="row" class="col-num">4</th><td class="col-num">1</td><td class="col-roles">Seer</td><td class="col-num">2</td></tr>
+            <tr><th scope="row" class="col-num">5</th><td class="col-num">1</td><td class="col-roles">Seer, Witch</td><td class="col-num">2</td></tr>
+            <tr><th scope="row" class="col-num">6</th><td class="col-num">2</td><td class="col-roles">Seer, Witch</td><td class="col-num">2</td></tr>
+            <tr><th scope="row" class="col-num">7</th><td class="col-num">2</td><td class="col-roles">Seer, Witch</td><td class="col-num">3</td></tr>
+            <tr><th scope="row" class="col-num">8</th><td class="col-num">2</td><td class="col-roles">Seer, Witch, Hunter</td><td class="col-num">3</td></tr>
+            <tr><th scope="row" class="col-num">9</th><td class="col-num">3</td><td class="col-roles">Seer, Witch, Hunter</td><td class="col-num">3</td></tr>
+            <tr><th scope="row" class="col-num">10</th><td class="col-num">3</td><td class="col-roles">Seer, Witch, Hunter</td><td class="col-num">4</td></tr>
+            <tr><th scope="row" class="col-num">11</th><td class="col-num">3</td><td class="col-roles">Seer, Witch, Hunter, Bodyguard</td><td class="col-num">4</td></tr>
+            <tr><th scope="row" class="col-num">12</th><td class="col-num">4</td><td class="col-roles">Seer, Witch, Hunter, Bodyguard</td><td class="col-num">4</td></tr>
+            <tr><th scope="row" class="col-num">13</th><td class="col-num">4</td><td class="col-roles">Seer, Witch, Hunter, Bodyguard</td><td class="col-num">5</td></tr>
+            <tr><th scope="row" class="col-num">14</th><td class="col-num">4</td><td class="col-roles">Seer, Witch, Hunter, Bodyguard, Cupid</td><td class="col-num">5</td></tr>
+            <tr><th scope="row" class="col-num">15</th><td class="col-num">4</td><td class="col-roles">Seer, Witch, Hunter, Bodyguard, Cupid</td><td class="col-num">6</td></tr>
+            <tr><th scope="row" class="col-num">16</th><td class="col-num">5</td><td class="col-roles">Seer, Witch, Hunter, Bodyguard, Cupid</td><td class="col-num">6</td></tr>
+            <tr><th scope="row" class="col-num">17</th><td class="col-num">5</td><td class="col-roles">Seer, Witch, Hunter, Bodyguard, Cupid</td><td class="col-num">7</td></tr>
+            <tr><th scope="row" class="col-num">18</th><td class="col-num">5</td><td class="col-roles">Seer, Witch, Hunter, Bodyguard, Cupid</td><td class="col-num">8</td></tr>
+            <tr><th scope="row" class="col-num">19</th><td class="col-num">6</td><td class="col-roles">Seer, Witch, Hunter, Bodyguard, Cupid</td><td class="col-num">8</td></tr>
+            <tr><th scope="row" class="col-num">20</th><td class="col-num">6</td><td class="col-roles">Seer, Witch, Hunter, Bodyguard, Cupid</td><td class="col-num">9</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section class="seo-section seo-faq" aria-labelledby="seo-faq-title">
+        <div class="seo-section-head">
+          <h2 class="serif-title seo-heading" id="seo-faq-title">Frequently asked questions</h2>
+        </div>
+        <div class="seo-section-body">
+          <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-summary serif-title">
+              <span class="faq-q-text">How do you play werewolf without cards?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>Pick your player count above, tap Deal, and show each seat&#39;s QR code one at a time. Everyone scans their own code to check their secret role on their phone, then puts the phone away so the table can play with eyes closed at night and open discussion by day.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary serif-title">
+              <span class="faq-q-text">How many players do you need for werewolf?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>You can start with 4 players for a quick warm-up or rules teach, and this dealer scales up to 20 seats. Most groups find 6 to 12 players hits the sweet spot: enough special roles for real deduction without day discussions dragging on too long.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary serif-title">
+              <span class="faq-q-text">How many werewolves should be in a game?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>A practical rule of thumb is roughly one werewolf for every three to four players. This generator defaults to 1 wolf for 4 to 5 players, 2 for 6 to 8, 3 for 9 to 11, 4 for 12 to 15, 5 for 16 to 18, and 6 for 19 to 20, as shown in the table above. You can always tweak counts before dealing.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary serif-title">
+              <span class="faq-q-text">What if someone at the table does not have a phone?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>No problem. On that player&#39;s seat card, tap Show here instead of scanning. Hand your phone over, let them press and hold to peek at their role, and have them release the screen to cover it before passing the phone back.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary serif-title">
+              <span class="faq-q-text">Can other players see my card or cheat?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>Each QR code only holds that one seat&#39;s card, the role name is obfuscated in the link, and holding to peek helps keep casual glances off your screen. The host view also hides seat assignments after dealing so the dealer can join the round. That said, this is a simple table helper, not an anti-cheat system: it relies on friends not scanning someone else&#39;s code or peeking over shoulders.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary serif-title">
+              <span class="faq-q-text">Do we need an internet connection to use this?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Each player&#39;s phone needs an internet connection when scanning the QR code so their browser can load the card page. There is no live room to stay connected to, so once everyone has seen their role, you can put phones away and do not need to stay online.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-summary serif-title">
+              <span class="faq-q-text">Do we still need someone to be the moderator?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>If you use this webpage, yes. After dealing, the page includes a built-in text night guide with read-aloud cues and a day timer, so one person still needs to act as moderator and read it aloud. If everyone wants to play at the table instead of moderating, the Moonhowl iPhone app can narrate the night with voice. Keep in mind that cards dealt on this webpage do not carry over into the app, so you will deal a fresh round inside Moonhowl.</p>
+            </div>
+          </details>
+          </div>
+        </div>
+      </section>
+      <section class="seo-section seo-app" aria-labelledby="seo-app-title">
+        <div class="seo-app-copy">
+          <h2 class="serif-title seo-heading" id="seo-app-title">Want everyone to play, with no moderator sitting out?</h2>
+          <p class="seo-app-body">When nobody wants to sit out and run the night by hand, try Moonhowl: Werewolf Narrator on iPhone. Put one phone in the middle of the table and let the voice narrator call each role awake in order, offline, with no accounts and no ads. Eliminated roles are still called at night so nobody can deduce who is gone. Your first 3 games are free with full features (all 13 roles and up to 20 players), followed by 1 free game per day with the 7 classic roles for up to 12 players. Cards dealt on this website do not carry over into the app, so deal a new round inside Moonhowl when you switch over.</p>
+        </div>
+        <div class="seo-app-cta">
+          <a class="btn-primary btn-store" id="seoStoreBtn" data-store-cta="seo" href="https://apps.apple.com/app/id6849438827" target="_blank" rel="noopener noreferrer" hidden>
+            <span>Get Moonhowl on the App Store</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <p class="iphone-only-note" id="seoNonIphoneNote" data-non-iphone-note="seo">Moonhowl is available as an iPhone app.</p>
+        </div>
+      </section>
+      </article>
+    </main>
+
+    <footer class="site-footer" id="siteFooter">
+      <nav class="lang-nav" aria-label="Language">
+        <a href="/" hreflang="en" aria-current="page" class="lang-link is-current">English</a>
+        <a href="/de/" hreflang="de" class="lang-link">Deutsch</a>
+        <a href="/zh-hant/" hreflang="zh-Hant" class="lang-link">繁體中文</a>
+      </nav>
+      <p class="footer-note">Cards are shuffled in your browser. We count visits anonymously, without cookies, and never see who got which role.</p>
+    </footer>
+  </div>
+
+  <dialog class="confirm-dialog" id="newDealDialog" aria-labelledby="confirmNewDealTitle">
+    <div class="confirm-box">
+      <h2 class="serif-title" id="confirmNewDealTitle">Start a new deal?</h2>
+      <p class="muted-copy">This clears the current progress and shuffles a new deck. Old links people already scanned will still open, so remind everyone to scan the new codes.</p>
+      <div class="confirm-actions">
+        <button type="button" class="btn-ghost" id="cancelNewDealBtn">Keep dealing</button>
+        <button type="button" class="btn-primary" id="confirmNewDealBtn">New deal</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="confirm-dialog" id="showHereDialog" aria-labelledby="confirmShowHereTitle">
+    <div class="confirm-box">
+      <h2 class="serif-title" id="confirmShowHereTitle">Show Seat 1 on this phone?</h2>
+      <p class="muted-copy" id="confirmShowHereBody">Only for this player without a phone. Hand your device directly to Seat 1 so no one else peeks.</p>
+      <div class="confirm-actions">
+        <button type="button" class="btn-ghost" id="cancelShowHereBtn">Cancel</button>
+        <button type="button" class="btn-primary" id="confirmShowHereBtn">Only for Seat 1</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="confirm-dialog" id="clearSeatsDialog" aria-labelledby="confirmClearSeatsTitle">
+    <div class="confirm-box">
+      <h2 class="serif-title" id="confirmClearSeatsTitle">Clear local seat codes?</h2>
+      <p class="muted-copy">This removes all seat QR codes from this device so nobody can view them again here. Players who already scanned keep their links, and the night guide still works.</p>
+      <div class="confirm-actions">
+        <button type="button" class="btn-ghost" id="cancelClearSeatsBtn">Keep codes</button>
+        <button type="button" class="btn-primary" id="confirmClearSeatsBtn">Clear seat codes</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
